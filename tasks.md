@@ -8,6 +8,12 @@
   
 - Make sure having Redux Devtools installed in your Browser ([Chrome](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en), [Firefox](https://addons.mozilla.org/de/firefox/addon/reduxdevtools/)).
 
+### Bonus
+
+- If you like to have more consistency in your NgRx code base you might want to check out _@ngrx/eslint-plugin_. It represents a list of the recommended code style used by the NgRx Team
+- Install @ngrx/eslint-plugin with `ng add @ngrx/eslint-plugin`
+- You can read about each rule in the docs: https://ngrx.io/guide/eslint-plugin
+
 ## 2. Dispatch an Action
 > 10min
 
